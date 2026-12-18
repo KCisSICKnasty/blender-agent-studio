@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "repo": "KCisSICKnasty/blender-agent-studio",
+  "upstream": "ifBars/blender-agent-studio",
+  "author": "kcissicknasty",
+  "suite": "SICKnasty Suite",
+  "active_mods": [
+    "Radhorses",
+    "Bad Blood",
+    "FCOMiC"
+  ],
+  "env_overrides": {
+    "BLENDER_EXE": "LIBNASTY_BLENDER_EXE",
+    "ASSET_STAGING": "LIBNASTY_ASSET_STAGING"
+  }
+}
