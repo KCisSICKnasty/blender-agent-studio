@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "repo": "KCisSICKnasty/blender-agent-studio",
   "upstream": "ifBars/blender-agent-studio",
   "author": "kcissicknasty",
@@ -12,5 +12,31 @@
   "env_overrides": {
     "BLENDER_EXE": "LIBNASTY_BLENDER_EXE",
     "ASSET_STAGING": "LIBNASTY_ASSET_STAGING"
-  }
+  },
+  "code_style": {
+    "allow_comments": false
+  },
+  "active_suite_focus": [
+    "FCOMiC",
+    "PALADIN",
+    "Radhorses",
+    "Bad Blood",
+    "Cohesion",
+    "Coyote-Tobacco-Chew",
+    "MERGEnasty",
+    "CURATEnasty",
+    "STAGEnasty"
+  ],
+  "esl_policy": {
+    "prefer_esl_flag": true,
+    "esl_range_min": "0x800",
+    "esl_range_max": "0xFFF"
+  },
+  "protected_read_only_paths": [
+    "D:\\SICKnasty Suite",
+    "D:\\xEdit 4.1.5q",
+    "F:\\Claude\\backup\\Private Account Files",
+    "D:\\Claude\\_lightbox"
+  ],
+  "output_root": "F:\\Claude\\Claude outputs"
 }
